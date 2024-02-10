@@ -16,6 +16,8 @@ These ideas are captured by the following diagram.
 ## Feature store
 A feature store is a centralised repository for storing, managing, and serving machine learning features or attributes used for training predictive models. The developers of Feast, an open-sourced feature store, wrote a [great article](https://feast.dev/blog/what-is-a-feature-store/) that explains feature stores in depth.
 
+At the start of this project, I came across the idea of features platforms, which build on feature stores and add feature transform pipelines. This functionality can be achieved by combining feature stores with feature transformation pipelines in Spark or Pandas, albeit not that scalable. Since this project will only transform data coming from two sources, a feature store is enough.
+
 # Tools
 
 ## Data Management
