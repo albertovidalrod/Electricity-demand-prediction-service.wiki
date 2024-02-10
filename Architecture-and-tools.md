@@ -25,5 +25,4 @@ At the start of this project, I came across the idea of features platforms, whic
 * [Data Version Control](https://dvc.org). 
 
 ## Feature store
-The choice of feature store hasn't been made yet.
-* [Feast]
+* [Feast](https://feast.dev). The choice isn't definitive, but Feast is the preferred choice since it's open-sourced
