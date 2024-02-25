@@ -18,6 +18,14 @@ A feature store is a centralised repository for storing, managing, and serving m
 
 At the start of this project, I came across the idea of features platforms, which build on feature stores and add feature transform pipelines. This functionality can be achieved by combining feature stores with feature transformation pipelines in Spark or Pandas, albeit not that scalable. Since this project will only transform data coming from two sources, a feature store is enough.
 
+The architecture of the data ingestion and the feature store is as follows:
+
+![feature_store_diagram drawio](https://github.com/albertovidalrod/Electricity-demand-prediction-service/assets/130750341/f7287554-269b-44e9-8ac0-d2061a71d8b1)
+
+No real time data will be used for the prediction service, in fact, only the weather data will be used for online inference. Electricity demand data will only be used for training purposes.
+
+
+
 # Tools
 
 ## Data Management
